@@ -1,6 +1,6 @@
 # 🦋 Menelaus (beta)
 
-*A native iOS AI client built around your models, your providers, and your data\.*
+*A native iOS AI client built around your models, your providers, and your data. Menelaus 1.5 is coming.
 
 ![Swift](https://img.shields.io/badge/Swift-6.2-orange)
 ![Platform](https://img.shields.io/badge/platform-iOS-0A84FF)
